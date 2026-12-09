@@ -77,7 +77,15 @@ last=t;const end=alive().length<2||!P[0].l;
 $('msg').textContent=win.length?`Round winner: ${win.map(e=>name(P.indexOf(e.p))).join(', ')}.${end?(P[0].l?' Aap match jeet gaye!':' Aap bahar ho gaye.'):''}`:'Sab invalid. Kisi ki life nahi kati.';
 $('ctl').innerHTML=`<button id="go">${end?'Naya match':'Agla round'}</button>`;$('go').onclick=end?setup:round}
 // Firebase config yahan paste karein
-const firebaseConfig = null;
+const firebaseConfig = {
+  apiKey: "AIzaSyBOP_048WHi0m9yRoUn5kY4DvjL-fLSr0o",
+  authDomain: "taraazu-8fa29.firebaseapp.com",
+  databaseURL: "https://taraazu-8fa29-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "taraazu-8fa29",
+  storageBucket: "taraazu-8fa29.firebasestorage.app",
+  messagingSenderId: "409626652262",
+  appId: "1:409626652262:web:fdda2bdc5ca03df22447a7"
+};
 
 let db, me, ref, key;
 const say=t=>$('msg').textContent=t;
